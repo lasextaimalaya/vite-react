@@ -1,5 +1,23 @@
-# ...
-[[d1_databases]]
-binding = "bin"
-database_id = "1b8af6c1-7bae-4379-982f-9c830b380394"
-# ...
+{
+  // ...
+  "observability": {
+    "enabled": false,
+    "head_sampling_rate": 1,
+    "redact_query_string": false,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true
+    },
+    "issues": {
+      "enabled": false
+    }
+  },
+  // ...
+}
